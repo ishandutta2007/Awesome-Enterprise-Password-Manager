@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Rippling RPass (Password Manager)](https://rippling.com)**  
-
-  HRIS-connected enterprise password manager automatically provisioning, sharing, and revoking team credentials, 2FA tokens, and passkeys based on employee role, department, and onboarding/offboarding status.
-
-
-
-- **[1Password Business](https://1password.com)**  
-
-  Industry-leading enterprise password and passkey manager featuring Watchtower security alerts, SSO/SCIM provisioning, Secrets Automation, Travel Mode, and granular vault permissions.
-
-
-
-- **[Dashlane Business](https://dashlane.com)**  
-
-  Zero-knowledge enterprise credential management platform offering real-time phishing alerts, dark-web monitoring, Confidential SSO, SCIM directory sync, and Password Health scoring.
-
-
-
-- **[Bitwarden Enterprise](https://bitwarden.com)**  
-
-  Open-source-backed cloud enterprise password and secrets manager delivering end-to-end AES-256 encryption, SSO/SCIM integration, event audit logs, Bitwarden Secrets Manager, and flexible cloud/self-hosted deployment.
-
-
-
-- **[LastPass Business](https://lastpass.com)**  
-
-  Cloud password management and SSO solution providing centralized admin policies, shared team folders, dark-web credential monitoring, and federated directory integration.
-
-
-
-- **[Keeper Security (Keeper Enterprise)](https://keepersecurity.com)**  
-
-  Zero-trust, zero-knowledge enterprise password, passkey, and Privileged Access Management (PAM) platform featuring BreachWatch, RBAC enforcement, and Secrets Manager.
-
-
-
-- **[Proton Pass for Business](https://proton.me)**  
-
-  End-to-end encrypted enterprise password and email-alias manager built by Proton under Swiss privacy laws with shared vaults, passkey support, and Sentinel threat protection.
-
-
-
-- **[NordPass Business](https://nordpass.com)**  
-
-  Enterprise password and passkey manager utilizing XChaCha20 encryption, Data Breach Scanner, company-wide password policy enforcement, and Google Workspace/Entra ID/Okta SSO.
-
-
-
-- **[RoboForm for Business](https://roboform.com)**  
-
-  Centralized enterprise password manager and form filler offering granular group permissions, Active Directory/Azure AD sync, emergency access, and audit reporting.
-
-
-
-- **[Enpass Business](https://enpass.io)**  
-
-  Offline-first enterprise password manager storing encrypted vaults directly inside your organization's own Microsoft 365, Google Workspace, Nextcloud, or S3 storage rather than vendor servers.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Rippling RPass (Password Manager)](https://rippling.com)** | HRIS-connected enterprise password manager automatically provisioning, sharing, and revoking team credentials, 2FA tokens, and passkeys based on employee role, department, and onboarding/offboarding status. | Starts at **$8/user/month** for Rippling Unity (core workforce platform) + **$8/user/month** for IAM/IT add-on (plus base monthly fee) | **14-day free trial** for Rippling IT module (full access); no permanent free tier (6 months free for eligible venture-backed startups) |
+| **[1Password Business](https://1password.com)** | Industry-leading enterprise password and passkey manager featuring Watchtower security alerts, SSO/SCIM provisioning, Secrets Automation, Travel Mode, and granular vault permissions. | **$19.95/month** flat (Teams Starter Pack, up to 10 users, billed annually); **$8.99/user/month** (Business, billed annually) | **14-day free trial** (no credit card required; full access to chosen tier features for all trial seats) |
+| **[Dashlane Business](https://dashlane.com)** | Zero-knowledge enterprise credential management platform offering real-time phishing alerts, dark-web monitoring, Confidential SSO, SCIM directory sync, and Password Health scoring. | **$4/user/month** (Omnix Credential Protection, billed annually); **$8/user/month** (Omnix Password Management, billed annually) | **14-day free trial** (no credit card required; full access to Admin Console and vaulting; VPN restricted) |
+| **[Bitwarden Enterprise](https://bitwarden.com)** | Open-source-backed cloud enterprise password and secrets manager delivering end-to-end AES-256 encryption, SSO/SCIM integration, event audit logs, Bitwarden Secrets Manager, and flexible cloud/self-hosted deployment. | **$6/user/month** (billed annually) or **$7/user/month** (billed monthly) | **14-day free trial** (full access to Enterprise features for provisioned seats; cancel anytime before 14 days) |
+| **[LastPass Business](https://lastpass.com)** | Cloud password management and SSO solution providing centralized admin policies, shared team folders, dark-web credential monitoring, and federated directory integration. | **$4.00–$4.25/user/month** (Teams, up to 50 users, billed annually); **$7.00/user/month** (Business, unlimited users, billed annually) | **14-day free trial** (no credit card required; typically up to 10 test licenses with full tier functionality) |
+| **[Keeper Security (Keeper Enterprise)](https://keepersecurity.com)** | Zero-trust, zero-knowledge enterprise password, passkey, and Privileged Access Management (PAM) platform featuring BreachWatch, RBAC enforcement, and Secrets Manager. | Starts around **$6/user/month** (Enterprise baseline, billed annually) | **14-day free trial** (no credit card required; unlimited user invitations and full access to RBAC, SSO/SCIM, and vaulting) |
+| **[Proton Pass for Business](https://proton.me)** | End-to-end encrypted enterprise password and email-alias manager built by Proton under Swiss privacy laws with shared vaults, passkey support, and Sentinel threat protection. | **$1.99–$4.99/user/month** (Pass Essentials, billed annually); **$4.49–$6.99/user/month** (Pass Professional, billed annually) | **Free forever** (Proton Pass Basic: up to 30 users, unlimited logins/notes/cards, 10 hide-my-email aliases/user, 1 device/user); **14-day free trial** for paid plans |
+| **[NordPass Business](https://nordpass.com)** | Enterprise password and passkey manager utilizing XChaCha20 encryption, Data Breach Scanner, company-wide password policy enforcement, and Google Workspace/Entra ID/Okta SSO. | **$1.79–$1.99/user/month** (Teams, 10-user pack, billed annually/multi-year); **$3.59–$3.99/user/month** (Business, min 5 users, up to 250) | **14-day free trial** (no credit card required; full access to business tier features) |
+| **[RoboForm for Business](https://roboform.com)** | Centralized enterprise password manager and form filler offering granular group permissions, Active Directory/Azure AD sync, emergency access, and audit reporting. | **$3.33/user/month** ($39.95/user/year, billed annually; volume discounts available) | **14-day free trial** (full access to Admin Center, SSO, SCIM, RBAC, and dark web monitoring) |
+| **[Enpass Business](https://enpass.io)** | Offline-first enterprise password manager storing encrypted vaults directly inside your organization's own Microsoft 365, Google Workspace, Nextcloud, or S3 storage rather than vendor servers. | **$1.99–$2.99/user/month** (Standard Business, billed annually) | **14-day to 30-day free trial** (corporate/work email required; full access to admin console, M365/Google Workspace storage, and sharing) |
 
 
 
