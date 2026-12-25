@@ -50,57 +50,57 @@ The global **Enterprise Password Management (EPM)** market is valued at approxim
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[Vaultwarden (`dani-garcia/vaultwarden`)](https://github.com/dani-garcia/vaultwarden)** [![GitHub stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=social&color=white)](https://github.com/dani-garcia/vaultwarden/stargazers)  
+- **[Vaultwarden (`dani-garcia/vaultwarden`)](https://github.com/dani-garcia/vaultwarden)** [![GitHub_Stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=social&color=white)](https://github.com/dani-garcia/vaultwarden/stargazers)  
   Ultra-lightweight, community-maintained open-source Bitwarden-compatible server written in Rust—enabling organizations to self-host full Bitwarden organization vaults, collections, 2FA, and passkeys on minimal RAM.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Open-source Identity and Access Management (IAM) platform providing SSO (OIDC/SAML), WebAuthn passkeys, and centralized user federation for enterprise password vaults.
 
-- **[Infisical (`Infisical/infisical`)](https://github.com/Infisical/infisical)** [![GitHub stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
+- **[Infisical (`Infisical/infisical`)](https://github.com/Infisical/infisical)** [![GitHub_Stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
   Open-source end-to-end encrypted secrets management platform for DevOps and engineering teams to sync API keys, database credentials, and environment variables across infrastructure.
 
-- **[KeePassXC (`keepassxreboot/keepassxc`)](https://github.com/keepassxreboot/keepassxc)** [![GitHub stars](https://img.shields.io/github/stars/keepassxreboot/keepassxc?style=social&color=white)](https://github.com/keepassxreboot/keepassxc/stargazers)  
+- **[KeePassXC (`keepassxreboot/keepassxc`)](https://github.com/keepassxreboot/keepassxc)** [![GitHub_Stars](https://img.shields.io/github/stars/keepassxreboot/keepassxc?style=social&color=white)](https://github.com/keepassxreboot/keepassxc/stargazers)  
   Battle-tested, cross-platform open-source offline desktop password manager written in C++ using the open KDBX4 database format, YubiKey hardware challenge-response, SSH agent integration, and browser autofill.
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Open-source Identity Provider (IdP) supplying SSO (OIDC/SAML), WebAuthn passkeys, and automated SCIM user provisioning/deprovisioning to enterprise password vaults.
 
-- **[Teleport (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source Zero-Trust Infrastructure Access and Privileged Access Management (PAM) platform eliminating shared static server/database passwords in favor of short-lived identity certificates.
 
-- **[Bitwarden Server (`bitwarden/server`)](https://github.com/bitwarden/server)** [![GitHub stars](https://img.shields.io/github/stars/bitwarden/server?style=social&color=white)](https://github.com/bitwarden/server/stargazers)  
+- **[Bitwarden Server (`bitwarden/server`)](https://github.com/bitwarden/server)** [![GitHub_Stars](https://img.shields.io/github/stars/bitwarden/server?style=social&color=white)](https://github.com/bitwarden/server/stargazers)  
   Flagship open-source, audited zero-knowledge password and passkey management server supporting enterprise organizations, collections, SSO/SCIM, and full self-hosting.
 
-- **[KeeWeb (`keeweb/keeweb`)](https://github.com/keeweb/keeweb)** [![GitHub stars](https://img.shields.io/github/stars/keeweb/keeweb?style=social&color=white)](https://github.com/keeweb/keeweb/stargazers)  
+- **[KeeWeb (`keeweb/keeweb`)](https://github.com/keeweb/keeweb)** [![GitHub_Stars](https://img.shields.io/github/stars/keeweb/keeweb?style=social&color=white)](https://github.com/keeweb/keeweb/stargazers)  
   Modern, self-hostable open-source web and desktop password manager 100% compatible with KeePass (`.kdbx`) files, supporting offline mode, YubiKey, and WebDAV/Nextcloud cloud sync.
 
-- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub_Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
   Linux Foundation-backed open-source secrets management and encryption-as-a-service platform (community fork of HashiCorp Vault) for enterprise infrastructure credentials.
 
-- **[gopass (`gopasspw/gopass`)](https://github.com/gopasspw/gopass)** [![GitHub stars](https://img.shields.io/github/stars/gopasspw/gopass?style=social&color=white)](https://github.com/gopasspw/gopass/stargazers)  
+- **[gopass (`gopasspw/gopass`)](https://github.com/gopasspw/gopass)** [![GitHub_Stars](https://img.shields.io/github/stars/gopasspw/gopass?style=social&color=white)](https://github.com/gopasspw/gopass/stargazers)  
   The slightly more awesome standard Unix password manager for teams—built in Go on top of Git and GPG/age encryption for CLI-first engineering organizations.
 
-- **[Passbolt (`passbolt/passbolt_api`)](https://github.com/passbolt/passbolt_api)** [![GitHub stars](https://img.shields.io/github/stars/passbolt/passbolt_api?style=social&color=white)](https://github.com/passbolt/passbolt_api/stargazers)  
+- **[Passbolt (`passbolt/passbolt_api`)](https://github.com/passbolt/passbolt_api)** [![GitHub_Stars](https://img.shields.io/github/stars/passbolt/passbolt_api?style=social&color=white)](https://github.com/passbolt/passbolt_api/stargazers)  
   Purpose-built open-source password manager for DevOps and agile teams utilizing OpenPGP end-to-end encryption, granular folder/group sharing, browser extensions, mobile apps, and CLI/REST APIs.
 
-- **[2FAuth (`Bubka/2FAuth`)](https://github.com/Bubka/2FAuth)** [![GitHub stars](https://img.shields.io/github/stars/Bubka/2FAuth?style=social&color=white)](https://github.com/Bubka/2FAuth/stargazers)  
+- **[2FAuth (`Bubka/2FAuth`)](https://github.com/Bubka/2FAuth)** [![GitHub_Stars](https://img.shields.io/github/stars/Bubka/2FAuth?style=social&color=white)](https://github.com/Bubka/2FAuth/stargazers)  
   Self-hosted open-source web application for managing and securely sharing Two-Factor Authentication (TOTP/HOTP) codes across team members without passing around physical phones.
 
-- **[Buttercup (`buttercup/buttercup-desktop`)](https://github.com/buttercup/buttercup-desktop)** [![GitHub stars](https://img.shields.io/github/stars/buttercup/buttercup-desktop?style=social&color=white)](https://github.com/buttercup/buttercup-desktop/stargazers)  
+- **[Buttercup (`buttercup/buttercup-desktop`)](https://github.com/buttercup/buttercup-desktop)** [![GitHub_Stars](https://img.shields.io/github/stars/buttercup/buttercup-desktop?style=social&color=white)](https://github.com/buttercup/buttercup-desktop/stargazers)  
   Free, open-source cross-platform password manager written in TypeScript/Node.js storing encrypted archives directly on WebDAV, Nextcloud, Dropbox, Google Drive, or local filesystems.
 
-- **[Padloc (`padloc/padloc`)](https://github.com/padloc/padloc)** [![GitHub stars](https://img.shields.io/github/stars/padloc/padloc?style=social&color=white)](https://github.com/padloc/padloc/stargazers)  
+- **[Padloc (`padloc/padloc`)](https://github.com/padloc/padloc)** [![GitHub_Stars](https://img.shields.io/github/stars/padloc/padloc?style=social&color=white)](https://github.com/padloc/padloc/stargazers)  
   Modern, sleek open-source password and data manager written in TypeScript featuring zero-knowledge PBKDF2/AES-GCM encryption, shared team vaults, and cross-platform web/desktop/mobile apps.
 
-- **[libfido2 (`Yubico/libfido2`)](https://github.com/Yubico/libfido2)** [![GitHub stars](https://img.shields.io/github/stars/Yubico/libfido2?style=social&color=white)](https://github.com/Yubico/libfido2/stargazers)  
+- **[libfido2 (`Yubico/libfido2`)](https://github.com/Yubico/libfido2)** [![GitHub_Stars](https://img.shields.io/github/stars/Yubico/libfido2?style=social&color=white)](https://github.com/Yubico/libfido2/stargazers)  
   Open-source library and CLI tooling by Yubico providing FIDO2/WebAuthn hardware security key communication over USB/NFC for enterprise passkey authentication.
 
-- **[Nextcloud Passwords (`marius-wieschollek/passwords`)](https://github.com/marius-wieschollek/passwords)** [![GitHub stars](https://img.shields.io/github/stars/marius-wieschollek/passwords?style=social&color=white)](https://github.com/marius-wieschollek/passwords/stargazers)  
+- **[Nextcloud Passwords (`marius-wieschollek/passwords`)](https://github.com/marius-wieschollek/passwords)** [![GitHub_Stars](https://img.shields.io/github/stars/marius-wieschollek/passwords?style=social&color=white)](https://github.com/marius-wieschollek/passwords/stargazers)  
   Full-featured open-source password manager app for Nextcloud featuring end-to-end encryption, folder sharing, security audits, and browser extensions.
 
-- **[Psono (`psono/psono-server`)](https://github.com/psono/psono-server)** [![GitHub stars](https://img.shields.io/github/stars/psono/psono-server?style=social&color=white)](https://github.com/psono/psono-server/stargazers)  
+- **[Psono (`psono/psono-server`)](https://github.com/psono/psono-server)** [![GitHub_Stars](https://img.shields.io/github/stars/psono/psono-server?style=social&color=white)](https://github.com/psono/psono-server/stargazers)  
   Enterprise-grade open-source password manager built in Python and React featuring multi-layered NaCl/AES-256-GCM cryptography, LDAP/SAML/OIDC SSO, SCIM provisioning, and fine-grained sharing policies.
 
 ---
@@ -108,7 +108,7 @@ The global **Enterprise Password Management (EPM)** market is valued at approxim
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add or update an entry in `README.md` with accurate pricing, valuation/revenue, or GitHub star badge.
+2. Add or update an entry in `README.md` with accurate pricing, valuation/revenue, or GitHub Stars_Badge.
 3. Open a Pull Request!
 
 ## ⭐ Star History
