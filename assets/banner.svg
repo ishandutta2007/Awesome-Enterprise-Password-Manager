@@ -1,0 +1,87 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.25" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs (strictly behind foreground text) -->
+  <circle cx="200" cy="80" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;250;200" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="80;110;80" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1000" cy="240" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;950;1000" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="240;200;240" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Shield / Vault Icon on Right -->
+  <g transform="translate(960, 75)">
+    <path d="M90 10 L165 40 V95 C165 145 130 175 90 190 C50 175 15 145 15 95 V40 L90 10 Z"
+          fill="#0F172A" fill-opacity="0.85" stroke="url(#accentGrad)" stroke-width="3">
+      <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite" />
+    </path>
+    <!-- Lock Body -->
+    <rect x="65" y="90" width="50" height="40" rx="6" fill="url(#accentGrad)" fill-opacity="0.9" />
+    <!-- Lock Shackle -->
+    <path d="M75 90 V72 C75 63 81 56 90 56 C99 56 105 63 105 72 V90"
+          fill="none" stroke="#E2E8F0" stroke-width="4.5" stroke-linecap="round" />
+    <!-- Keyhole -->
+    <circle cx="90" cy="107" r="4.5" fill="#0B1120" />
+    <rect x="88" y="109" width="4" height="10" rx="2" fill="#0B1120" />
+    <!-- Pulse Ring -->
+    <circle cx="90" cy="100" r="55" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.4">
+      <animate attributeName="r" values="55;75;55" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" values="0.4;0;0.4" dur="4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Text (Guaranteed unobstructed) -->
+  <g transform="translate(70, 95)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="40" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome Enterprise Password Manager
+    </text>
+    <rect x="0" y="18" width="120" height="4" rx="2" fill="url(#accentGrad)">
+      <animate attributeName="width" values="120;200;120" dur="5s" repeatCount="indefinite" />
+    </rect>
+    <text x="0" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="19" font-weight="400" fill="#CBD5E1">
+      Curated SaaS Platforms &amp; Open-Source Zero-Knowledge Vaults, Passkeys &amp; PAM
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 92)">
+      <rect x="0" y="0" width="165" height="32" rx="16" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5" />
+      <text x="82.5" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#38BDF8">Zero-Knowledge</text>
+
+      <rect x="180" y="0" width="175" height="32" rx="16" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.5" />
+      <text x="267.5" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#818CF8">Passkeys &amp; SSO/SCIM</text>
+
+      <rect x="370" y="0" width="175" height="32" rx="16" fill="#1E293B" stroke="#C084FC" stroke-opacity="0.5" />
+      <text x="457.5" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#C084FC">Secrets &amp; PAM</text>
+    </g>
+  </g>
+</svg>
