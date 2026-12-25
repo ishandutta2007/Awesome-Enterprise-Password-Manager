@@ -6,6 +6,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://makeapullrequest.com)
 [![Focus](https://img.shields.io/badge/Focus-Zero--Knowledge%20%26%20PAM-blue?style=flat-square)](#)
 [![Updated](https://img.shields.io/badge/Updated-December%202026-informational?style=flat-square)](#)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 **Curated List of SaaS/Commercial Enterprise Password Managers & Open-Source Self-Hosted Vaults**  
 *Focused on Zero-Knowledge Team Password Vaults, Passkey & WebAuthn Management, Shared Credential Governance, Privileged Access Management (PAM), Secrets Management, SSO/SCIM Provisioning & Hardware Security Key Integration*
@@ -109,6 +110,16 @@ The global **Enterprise Password Management (EPM)** market is valued at approxim
 1. Fork this repository.
 2. Add or update an entry in `README.md` with accurate pricing, valuation/revenue, or GitHub star badge.
 3. Open a Pull Request!
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Password-Manager&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Password-Manager&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Enterprise Password Manager**! If you found this curated list helpful, please consider giving it a ⭐ **star**, **forking** it, or **sharing** it with your security and DevOps teams.
+
+If you'd like to support ongoing maintenance and curation, you can [☕ Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007).
 
 ## ⚠️ Disclaimer
 
